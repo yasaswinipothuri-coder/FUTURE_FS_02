@@ -1,0 +1,75 @@
+.lead-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+
+.lead-item {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 2px solid transparent;
+}
+
+.lead-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.lead-item.selected {
+  border-color: #667eea;
+  background: #f8f9ff;
+}
+
+.lead-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.lead-header h3 {
+  color: #333;
+  font-size: 16px;
+  margin: 0;
+}
+
+.status-badge {
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.lead-email {
+  color: #666;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.lead-phone {
+  color: #666;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.lead-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #999;
+}
+
+.source {
+  text-transform: capitalize;
+}
